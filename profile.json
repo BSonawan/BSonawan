@@ -1,0 +1,21 @@
+{
+  "username": "BSonawan",
+  "name": "Bhavesh Sonawane",
+  "accent": "#d7ff3c",
+  "roles": ["MCA Student", "Java Full-Stack", "ML Research"],
+  "chips": ["Pune, India", "open to internships"],
+  "headlines": [
+    "I build Java and Python apps, and research machine learning.",
+    "Projects: Intranet-Chat-Application, IRIS-FLOWER-CLASSIFICATION.",
+    "Currently learning Spring Boot and React."
+  ],
+  "about": "MCA student in Pune working on machine learning research and full-stack projects. I build client-server apps in Java, REST APIs with Spring Boot, and CNN-based image classifiers with Python.",
+  "now": "building full-stack projects and looking for a software development internship.",
+  "work_subtitle": "things I built",
+  "projects": [
+    {"repo": "Intranet-Chat-Application", "description": "Client-server chat app in Java with chat rooms and password-protected private rooms.", "language": "Java", "language_color": "#b07219"},
+    {"repo": "IRIS-FLOWER-CLASSIFICATION", "description": "Flask web app that classifies uploaded iris photos with a CNN.", "language": "Python", "language_color": "#3572A5"},
+    {"repo": "Tourism-Management-system", "description": "Web app for tour packages, bookings and customer details.", "language": "PHP", "language_color": "#4F5D95"}
+  ],
+  "tools": ["java", "spring", "react", "py", "django", "mysql", "git"]
+}
