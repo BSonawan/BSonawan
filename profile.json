@@ -1,21 +1,68 @@
+
 {
   "username": "BSonawan",
   "name": "Bhavesh Sonawane",
   "accent": "#d7ff3c",
-  "roles": ["MCA Student", "Java Full-Stack", "ML Research"],
-  "chips": ["Pune, India", "open to internships"],
+  "roles": [
+    "MCA Student (2027)",
+    "Java Developer",
+    "Backend Developer",
+    "AI/ML Enthusiast"
+  ],
+  "chips": [
+    "Pune, India",
+    "Open to Internships",
+    "Open to Entry-Level Jobs"
+  ],
   "headlines": [
-    "I build Java and Python apps, and research machine learning.",
-    "Projects: Intranet-Chat-Application, IRIS-FLOWER-CLASSIFICATION.",
-    "Currently learning Spring Boot and React."
+    "Building backend applications with Java and Spring Boot.",
+    "Developing full-stack projects using React and REST APIs.",
+    "Exploring machine learning and AI-powered applications."
   ],
-  "about": "MCA student in Pune working on machine learning research and full-stack projects. I build client-server apps in Java, REST APIs with Spring Boot, and CNN-based image classifiers with Python.",
-  "now": "building full-stack projects and looking for a software development internship.",
-  "work_subtitle": "things I built",
+  "about": "I'm Bhavesh Sonawane, an MCA student at Trinity Academy of Engineering, Pune. I'm passionate about Java development, backend engineering, and machine learning. I work with Java, Spring Boot, REST APIs, React.js, SQL, and Python. I enjoy developing practical applications, solving programming problems, and learning technologies that help build real-world software solutions. I have also completed a machine learning internship and worked on academic and personal software projects.",
+  "now": "Strengthening my Java, Spring Boot, React, and DSA skills while building full-stack applications and exploring AI/ML. Actively looking for Java Developer, Backend Developer, and AI/ML internship opportunities.",
+  "work_subtitle": "My academic and personal development projects",
   "projects": [
-    {"repo": "Intranet-Chat-Application", "description": "Client-server chat app in Java with chat rooms and password-protected private rooms.", "language": "Java", "language_color": "#b07219"},
-    {"repo": "IRIS-FLOWER-CLASSIFICATION", "description": "Flask web app that classifies uploaded iris photos with a CNN.", "language": "Python", "language_color": "#3572A5"},
-    {"repo": "Tourism-Management-system", "description": "Web app for tour packages, bookings and customer details.", "language": "PHP", "language_color": "#4F5D95"}
+    {
+      "repo": "problem-circle",
+      "description": "A community-driven problem-solving platform built using Java, Spring Boot, React, and PostgreSQL. Features include JWT authentication, questions, answers, voting, bounties, and an NLP-based Python microservice for toxic comment and duplicate question detection.",
+      "language": "Java",
+      "language_color": "#b07219"
+    },
+    {
+      "repo": "Intranet-Chat-Application",
+      "description": "A Java client-server chat application featuring chat rooms and password-protected private rooms for secure communication.",
+      "language": "Java",
+      "language_color": "#b07219"
+    },
+    {
+      "repo": "FlowerSense",
+      "description": "A Python and Flask-based flower image classification application using MobileNetV2 deep learning to classify flower images across 105 categories.",
+      "language": "Python",
+      "language_color": "#3572A5"
+    },
+    {
+      "repo": "Tourism-Management-system",
+      "description": "A web-based tourism management application for managing tour packages, customer information, and bookings.",
+      "language": "PHP",
+      "language_color": "#4F5D95"
+    }
   ],
-  "tools": ["java", "spring", "react", "py", "django", "mysql", "git"]
+  "tools": [
+    "java",
+    "spring-boot",
+    "react",
+    "javascript",
+    "html5",
+    "css3",
+    "python",
+    "flask",
+    "mysql",
+    "postgresql",
+    "hibernate",
+    "git",
+    "github",
+    "docker",
+    "postman"
+  ]
 }
